@@ -6,7 +6,7 @@ function submitBtn() {
     let txtInput = document.getElementById("guessInput").value;
     console.log(txtInput);
 
-    if(maxCount <=  count){
+    if(maxCount < count){
         return;
 
     }
