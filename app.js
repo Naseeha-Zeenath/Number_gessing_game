@@ -16,6 +16,7 @@ function submitBtn() {
             icon: "success",
             draggable: true
         });
+        return;
     } else if (txtInput <= gessNum) {
         Swal.fire({
             icon: "error",
