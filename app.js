@@ -14,7 +14,7 @@ function submitBtn() {
 
     if (txtInput == gessNum) {
         Swal.fire({
-            title: "Drag me!",
+            title: "Correct answer!",
             icon: "success",
             draggable: true
         });
