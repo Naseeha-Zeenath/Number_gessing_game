@@ -12,12 +12,13 @@
 </head>
 
 <body >
-   
-    <section class="card shadow p-4 mx-auto mt-5 d-flex justify-content-center" style="max-width: 400px;">
+    <div class="container-fluid vh-100 d-flex justify-content-center align-items-center">
+
+        <section class="card shadow  p-4 d-flex cardDecoration" style="max-width: 400px;">
         <section class="content text-center">
             <h1>Guess The Number!</h1>
             <p>Guess a number between 1 and 10</p>
-            <input type="number" id="guessInput" class="form-control mb-3" placeholder="Enter your guess">
+            <input type="number" id="guessInput" class="form-control mb-3" placeholder="Enter your guess" style="text-align: center;">
 
             <div class="buttons d-flex justify-content-center gap-2">
                 <button type="button" class="btn btn-primary" id="submitButton" onclick="submitBtn()">Submit</button>
@@ -27,6 +28,10 @@
         </section>
 
     </section>
+
+    </div>
+   
+    
 
     <script src="app.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>

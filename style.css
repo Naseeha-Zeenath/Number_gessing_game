@@ -5,3 +5,10 @@ body{
     background-attachment: fixed;
     background-position: center;
 }
+
+.cardDecoration{
+    background-color: aliceblue;
+    border-radius: 30px;
+
+
+}
