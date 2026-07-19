@@ -1,15 +1,53 @@
-body{
+/* body{
     background-image: linear-gradient(45deg,rgb(24, 111, 211),rgb(11, 222, 186),rgb(48, 189, 1));
      background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-position: center;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    animation: gradientAnimation 10s ease infinite;
+} */
+
+
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+
+    background: linear-gradient(
+        45deg,
+        #fd8003,
+        #1baf28,
+        #00c4d2,
+        #fc06f0
+    );
+
+    background-size: 400%;
+    animation: backgroundAnimation 5s ease infinite;
+
 }
 
+@keyframes backgroundAnimation{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
 .cardDecoration{
     background-color: aliceblue;
     border-radius: 30px;
 
 
 }
+
+
