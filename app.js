@@ -1,8 +1,15 @@
+let randomNum = Math.random() * 10 + 1;
+
+let gessingNum = Math.floor(randomNum);
+
+console.log(gessingNum);
+
+
 let count = 1;
 let maxCount = 5;
 
 function submitBtn() {
-    let gessNum = 5;
+
     let txtInput = document.getElementById("guessInput").value;
     console.log(txtInput);
 
@@ -12,7 +19,7 @@ function submitBtn() {
     }
 
 
-    if (txtInput == gessNum) {
+    if (txtInput == gessingNum) {
         Swal.fire({
             title: "Correct answer!",
             icon: "success",
@@ -22,7 +29,7 @@ function submitBtn() {
 
 
 
-    } else if (txtInput <= gessNum) {
+    } else if (txtInput <= gessingNum) {
         if ((maxCount - count) != 0) {
             Swal.fire({
                 icon: "error",
@@ -33,7 +40,7 @@ function submitBtn() {
             Swal.fire({
                 icon: "info",
                 title: "Wrong ",
-                text: "Your number of attempts has exceeded. The correct answer is " + gessNum,
+                text: "Your number of attempts has exceeded. The correct answer is " + gessingNum,
             });
         }
 
@@ -50,7 +57,7 @@ function submitBtn() {
             Swal.fire({
                 icon: "info",
                 title: "Wrong Answer",
-                text: "Your number of attempts has exceeded. The correct answer is " + gessNum,
+                text: "Your number of attempts has exceeded. The correct answer is " + gessingNum,
             });
         }
     }
